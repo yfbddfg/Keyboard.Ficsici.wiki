@@ -34,8 +34,9 @@
 ![](https://psv4.userapi.com/s/v1/d/5PT6q8k_8gSFoNQJyAq63zCiq5c7vBmmC_RWXL6xf4dtiJW6GCYqn4IsYbKBlRAa4T0SYV1-5i2Z4ZKIpzIx0qQo7aL-iCAnXhf-jHx3V72vEfB8YnRylQ/lab1-3.png)
 
 `Лабораторная №4 "Подсчёт диграмм, нажатых удобным перебором в различных раскладках"`
+`Лабораторная №5 "Подсчёт диграмм и триграмм, нажатых удобным перебором в раскладках Вызов и Йцукен"`
 
-![](https://sun9-75.userapi.com/impg/INqQVBqTsajO-_QZznC1J-zmY1Pq6F3leBr1fw/rF4e8wvGQL8.jpg?size=1800x1200&quality=95&sign=275104fa65058b490c12d8e72f3c0ded&type=album)
+![](https://sun9-8.userapi.com/impg/POYuVpNfHr6x8UnEg4CiVS1rI-10oWPxKw8h1g/RXVMvjpGrlQ.jpg?size=1800x1200&quality=95&sign=b569927fe7dcd2cc41a9ebeb17df5871&type=album)
 
 #### **Вывод**
 
